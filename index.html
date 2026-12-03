@@ -125,6 +125,60 @@ button{background:linear-gradient(135deg,#3a6ea5,#2f5a8a);border-radius:999px;bo
 .recap{display:flex;gap:10px;margin-top:12px;justify-content:center}
 .recap span{background:#ffffff26;border:1px solid #ffffff66;border-radius:14px;padding:8px 14px;font-weight:800;font-size:clamp(11px,2vw,18px)}
 .recap small{display:block;font-weight:600;opacity:.85;font-size:.65em}
+
+#sub::before{content:"SGTO. BYTE";color:#e0b27a;font-weight:800;letter-spacing:.14em;font-size:.65em;margin-right:10px;white-space:nowrap}
+/* === estreno y final === */
+@keyframes fi{from{opacity:0}to{opacity:1}}@keyframes fo{to{opacity:0}}@keyframes zi{from{transform:scale(.95)}to{transform:scale(1.05)}}
+#cv,#title{transition:opacity .5s}#stage.cin #cv,#stage.cin #title{opacity:0}
+.cine,.cine.on{transform:none;filter:none;z-index:4;left:0;right:0;top:0;bottom:0;background:radial-gradient(circle at 50% 45%,#1d2f4acc,#05080fee 75%)}
+.cine::before{display:none}.scene.cine.on>*{animation:none}
+.cine .cx{position:absolute;inset:0}
+.cx::before,.cx::after{content:"";position:absolute;left:0;right:0;height:9%;background:#000;z-index:2}.cx::before{top:0}.cx::after{bottom:0}
+.cx>*{position:absolute;left:0;right:0;text-align:center}
+.cd{top:14%;height:60%;font-size:clamp(60px,18vw,170px);font-weight:800}
+.cd::before{content:"";position:absolute;left:50%;top:50%;height:92%;aspect-ratio:1;transform:translate(-50%,-50%);border:3px solid #ffffff44;border-radius:50%}
+.cd::after{content:"";position:absolute;inset:0;background:linear-gradient(#ffffff33,#ffffff33) center/1px 100% no-repeat,linear-gradient(#ffffff33,#ffffff33) center/100% 1px no-repeat}
+.cd b{position:absolute;left:0;right:0;top:50%;margin-top:-.6em;line-height:1.2;opacity:0;z-index:1}
+.scene.on .cd{animation:fo .3s 2.4s both}
+.scene.on .cd b{animation:cdn .8s both}.scene.on .cd b:nth-child(2){animation-delay:.8s}.scene.on .cd b:nth-child(3){animation-delay:1.6s}
+@keyframes cdn{0%{opacity:0;transform:scale(1.8)}15%,70%{opacity:1;transform:none}100%{opacity:0;transform:scale(.8)}}
+.pr{top:38%;opacity:0;font-weight:800;letter-spacing:.3em;font-size:clamp(12px,2.8vw,26px)}
+.pr small{display:block;font-weight:600;letter-spacing:.25em;opacity:.7;font-size:.55em;margin-top:8px;text-transform:uppercase}
+.scene.on .pr{animation:prs 1.8s 2.5s both}
+@keyframes prs{0%{opacity:0;letter-spacing:.6em}20%,80%{opacity:1;letter-spacing:.3em}100%{opacity:0;letter-spacing:.3em}}
+.tt{top:13%;opacity:0}.scene.on .tt{animation:fi .1s 4.3s both,zi 9s 4.3s linear both}
+.tl,.tr{font-size:clamp(30px,9vw,88px);font-weight:800;line-height:1;opacity:0}
+.tl{color:#a9c6e0;text-shadow:0 0 40px #3a6ea5cc,0 8px 24px #000a}.tr{color:#e0b27a;text-shadow:0 0 40px #d9a066aa,0 8px 24px #000a}
+.vs{font-size:clamp(14px,3.4vw,32px);font-weight:800;opacity:0;margin:6px 0}
+.scene.on .tl{animation:fL .8s 4.4s cubic-bezier(.2,.9,.3,1.1) both}.scene.on .tr{animation:fR .8s 5.4s cubic-bezier(.2,.9,.3,1.1) both}.scene.on .vs{animation:vsp .6s 5s both}
+@keyframes fL{from{opacity:0;transform:translateX(-90%) skewX(-12deg)}to{opacity:1;transform:none}}
+@keyframes fR{from{opacity:0;transform:translateX(90%) skewX(-12deg)}to{opacity:1;transform:none}}
+@keyframes vsp{0%{opacity:0;transform:scale(4) rotate(-20deg)}60%{opacity:1;transform:scale(.9)}100%{opacity:1;transform:none}}
+.tg{margin:14px 0 0;font-size:clamp(9px,1.7vw,16px);font-weight:600;letter-spacing:.22em;opacity:0}.scene.on .tg{animation:fi .8s 6.6s both}
+.meta{display:flex;gap:10px;justify-content:center;margin-top:14px;opacity:0}.scene.on .meta{animation:ru .8s 7.6s both}
+@keyframes ru{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.meta span{background:#ffffff1f;border:1px solid #ffffff55;border-radius:999px;padding:4px 12px;font-size:clamp(9px,1.5vw,14px);font-weight:700}
+.ray{top:-20%;bottom:-20%;left:38%;right:38%;background:linear-gradient(90deg,transparent,#a9c6e055,transparent);opacity:0}
+.scene.on .ray{animation:ry 3.5s 4.2s both}
+@keyframes ry{0%{opacity:0;transform:translateX(-90%) skewX(-14deg)}30%{opacity:.9}100%{opacity:.2;transform:translateX(90%) skewX(-14deg)}}
+.flash{top:0;bottom:0;background:#fff;opacity:0;z-index:3}.scene.on .flash{animation:fl2 .7s 5s forwards}
+@keyframes fl2{0%{opacity:.85}100%{opacity:0}}
+.out{width:92%;height:90%;position:relative}
+.cr{position:absolute;inset:0;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+.scene.on .cr{animation:fo .5s 9.2s both}
+.rl{position:absolute;left:0;right:0;top:100%;text-align:center}
+.rl h3{margin:0 0 10px;font-size:clamp(14px,2.6vw,24px);letter-spacing:.3em}
+.rl p{margin:0 0 12px;font-weight:800;font-size:clamp(10px,1.9vw,17px);line-height:1.25}
+.rl small{display:block;font-weight:600;opacity:.7;letter-spacing:.18em;text-transform:uppercase;font-size:.62em}
+.scene.on .rl{animation:roll 8s 1.2s linear both}
+@keyframes roll{from{top:100%;transform:none}to{top:0;transform:translateY(-100%)}}
+.nx{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;opacity:0}
+.scene.on .nx{animation:fi .6s 9.8s both}
+.nx .term{width:92%}
+.scene.on .nx .term span:nth-child(1){animation-delay:10.3s}.scene.on .nx .term span:nth-child(2){animation-delay:11.5s}.scene.on .nx .term span:nth-child(3){animation-delay:12.7s}
+.cont{font-size:clamp(20px,5vw,48px);font-weight:800;letter-spacing:.12em;background:linear-gradient(90deg,#a9c6e0,#e0b27a);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0}
+.cont i{font-style:normal;animation:blk 1s infinite}@keyframes blk{50%{opacity:0}}
+.scene.on .cont{animation:fi .1s 13.5s both,pop .8s 13.5s both}
 </style></head><body>
 <div id="wrap">
 <div id="stage">
@@ -132,27 +186,41 @@ button{background:linear-gradient(135deg,#3a6ea5,#2f5a8a);border-radius:999px;bo
  <div id="bg"><i class="orb o1"></i><i class="orb o2"></i><div id="grid"></div><div id="pt"></div></div>
  <div id="title">Cliente vs. Servidor</div>
  <canvas id="cv"></canvas><div id="fb">🧑‍💻</div>
- <div class="scene on" id="sc0"><div id="ht"><small>VIDEO EDUCATIVO · DESARROLLO WEB</small><h1><span>Cliente</span><em>vs.</em><span>Servidor</span></h1></div><span class="fl" style="top:12%;left:10%">&lt;/&gt;</span><span class="fl" style="top:55%;left:60%;animation-delay:.7s">{ }</span><span class="fl" style="top:30%;left:40%;animation-delay:1.2s">www</span><span class="fl" style="top:70%;left:20%;animation-delay:1.8s">JS</span><span class="fl" style="top:15%;left:80%;animation-delay:.3s">CSS</span></div>
+ <div class="scene" id="sc0"><div id="ht"><small>ENTRENAMIENTO BÁSICO · DESARROLLO WEB</small><h1><span>Cliente</span><em>vs.</em><span>Servidor</span></h1></div><span class="fl" style="top:12%;left:10%">&lt;/&gt;</span><span class="fl" style="top:55%;left:60%;animation-delay:.7s">{ }</span><span class="fl" style="top:30%;left:40%;animation-delay:1.2s">www</span><span class="fl" style="top:70%;left:20%;animation-delay:1.8s">JS</span><span class="fl" style="top:15%;left:80%;animation-delay:.3s">CSS</span></div>
  <div class="scene" id="sc1"><div class="win"><div class="tb">🌐 https://mipagina.com</div><div class="bd"><div style="font-weight:800">Mi página interactiva</div><p style="margin:8px"><span class="btn">¡Haz clic!</span><span class="cnt">👍 <b id="n1">0</b></span></p><div class="ex"><b>Ejemplo:</b> el contador sube en tu navegador, sin pedirle nada al servidor.</div><pre class="code">&lt;button onclick="likes++"&gt;</pre><div id="c1"></div></div></div></div>
  <div class="scene" id="sc2"><div style="text-align:center"><div style="display:flex;justify-content:center;align-items:center"><div class="rack"><b></b><b></b><b></b><b></b></div><span class="db">🗄️</span><div class="rack"><b></b><b></b><b></b><b></b></div></div><div class="ex"><b>Ejemplo:</b> al registrarte, el servidor recibe tus datos, los revisa y los guarda.</div><pre class="term"><span>$ node servidor.js</span><span>✔ Servidor activo en el puerto 3000</span><span>✔ Usuario guardado en la base de datos</span></pre><div id="c2" style="margin-top:8px"></div></div></div>
  <div class="scene" id="sc3"><div style="display:flex;flex-direction:column;gap:10px;width:92%;align-items:center"><div style="display:flex;align-items:center;gap:6px;width:100%;justify-content:center"><div class="box">💻 Cliente<br>(navegador)<br><small>Lo que ves e interactúas</small></div><div class="lanes">petición<div class="lane"><i></i></div><div class="lane r"><i></i></div>respuesta</div><div class="box">🗄️ Servidor<br><small>Procesa datos y operaciones</small></div></div><div class="ex"><b>Ejemplo: iniciar sesión</b></div><div class="steps"><span>① Escribes tu usuario y contraseña</span><span>② El servidor revisa tus datos</span><span>③ Tu pantalla muestra «¡Bienvenido!»</span></div></div></div>
  <div class="scene" id="sc4"><div style="text-align:center"><div style="font-size:clamp(18px,4vw,36px);font-weight:900">✅ Cliente + Servidor<br>= Web completa 🚀</div><div class="recap"><span>💻 Cliente<small>HTML · CSS · JavaScript</small></span><span>🗄️ Servidor<small>PHP · Node.js · Bases de datos</small></span></div></div></div>
+<div class="scene cine" id="sc5"><div class="cx"><div class="cd"><b>3</b><b>2</b><b>1</b></div><div class="pr">DEV·WEB STUDIO<small>presenta</small></div><div class="tt"><div class="tl">CLIENTE</div><div class="vs">VS.</div><div class="tr">SERVIDOR</div><p class="tg">ENTRENAMIENTO BÁSICO · SARGENTO BYTE</p><div class="meta"><span>🎬 Episodio 1</span><span>💻 + 🗄️</span><span>⏱ 2 min</span></div></div><i class="ray"></i><i class="flash"></i></div></div>
+ <div class="scene" id="sc6"><div class="out"><div class="cr"><div class="rl"><h3>🎞️ CRÉDITOS</h3><p><small>Protagonista</small>El Cliente 💻</p><p><small>Antagonista (muy amigable)</small>El Servidor 🗄️</p><p><small>Efectos especiales</small>HTML · CSS · JavaScript</p><p><small>Cocina y bodega</small>PHP · Node.js · Bases de datos</p><p><small>Café oficial</small>☕ La taza del escritorio</p><p><small>Ningún byte fue lastimado</small>durante la filmación</p></div></div><div class="nx"><pre class="term"><span>$ cliente --pedir «episodio-2»</span><span>⏳ Esperando respuesta del servidor…</span><span>✔ 200 OK · ¿Cómo se hablan?</span></pre><div class="cont">CONTINUARÁ<i>_</i></div></div></div></div>
  <div id="sub"></div>
  <div id="fx"></div>
  <div id="wipe"><i></i><i></i><i></i><i></i></div><div id="wc"><small id="wn"></small><span id="wt"></span></div>
- <div id="start"><div style="font-size:clamp(16px,3vw,26px);font-weight:800">Programación del lado del cliente y del lado del servidor</div><div>Video animado 3D · 1:30 · activa el sonido</div><button id="go">▶ Iniciar</button></div>
+ <div id="start"><div style="font-size:clamp(16px,3vw,26px);font-weight:800">Programación del lado del cliente y del lado del servidor</div><div>Video animado 3D · 1:58 · activa el sonido</div><button id="go">▶ Iniciar</button></div>
 </div>
 <div id="bar"><i id="pg"></i></div>
-<div id="ctl"><button id="rp" style="display:none">↻ Repetir</button><span id="time">0:00 / 1:30</span></div>
+<div id="ctl"><button id="rp" style="display:none">↻ Repetir</button><span id="time">0:00 / 1:58</span></div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
+const TOTAL=118,FT="1:58";
 const SC=[
-{t:0,e:10,sc:0,n:"Introducción",x:"¡Hola! Hoy vamos a conocer dos conceptos muy importantes en el desarrollo web: la programación del lado del cliente y la programación del lado del servidor. ¡Vamos a descubrir cómo funcionan!"},
-{t:10,e:35,sc:1,n:"💻 Lado del cliente",x:"La programación del lado del cliente, también conocida como Client-Side Programming, es el código que se ejecuta directamente en el navegador del usuario. Permite crear páginas interactivas y dinámicas. Algunos ejemplos son HTML, CSS y JavaScript. Su ventaja es que mejora la experiencia de navegación, aunque depende de las capacidades del navegador y del dispositivo.",chips:["c1",["HTML","CSS","JavaScript"],17]},
-{t:35,e:60,sc:2,n:"🗄️ Lado del servidor",x:"Por otro lado, tenemos la programación del lado del servidor, también llamada Server-Side Programming. Es el código que se ejecuta en un servidor web y se encarga de procesar información, administrar datos y controlar las funciones internas de una página. Algunos ejemplos son PHP y JavaScript con Node.js. Su ventaja es que permite almacenar y administrar grandes cantidades de información, aunque necesita un servidor para funcionar.",chips:["c2",["PHP","Node.js"],40]},
-{t:60,e:80,sc:3,n:"⚖️ Diferencias",x:"Entonces, ¿cuál es la diferencia? El lado del cliente se encarga de lo que el usuario ve y con lo que interactúa, mientras que el lado del servidor procesa la información y realiza las operaciones internas. ¡Ambos trabajan juntos para que una página web funcione correctamente!"},
-{t:80,e:90,sc:4,n:"👋 ¡Hasta la próxima!",x:"¡Y listo! Ahora sabemos que ambos lados son fundamentales para desarrollar sitios web. ¡Gracias por acompañarme y hasta la próxima!"}];
+{t:0,e:12,sc:5,cut:1,n:"🎬 Estreno",x:"Prepárate... porque hoy se enfrentan dos mundos. De un lado, el cliente. Del otro, el servidor. ¡Dos héroes, una sola web! Comienza la aventura."},
+{t:12,e:22,sc:0,n:"Introducción",x:"¡Hola! Hoy vamos a conocer dos conceptos muy importantes en el desarrollo web: la programación del lado del cliente y la programación del lado del servidor. ¡Vamos a descubrir cómo funcionan!"},
+{t:22,e:47,sc:1,pn:1,n:"💻 Lado del cliente",x:"La programación del lado del cliente, también conocida como Client-Side Programming, es el código que se ejecuta directamente en el navegador del usuario. Permite crear páginas interactivas y dinámicas. Algunos ejemplos son HTML, CSS y JavaScript. Su ventaja es que mejora la experiencia de navegación, aunque depende de las capacidades del navegador y del dispositivo.",chips:["c1",["HTML","CSS","JavaScript"],29]},
+{t:47,e:72,sc:2,pn:2,n:"🗄️ Lado del servidor",x:"Por otro lado, tenemos la programación del lado del servidor, también llamada Server-Side Programming. Es el código que se ejecuta en un servidor web y se encarga de procesar información, administrar datos y controlar las funciones internas de una página. Algunos ejemplos son PHP y JavaScript con Node.js. Su ventaja es que permite almacenar y administrar grandes cantidades de información, aunque necesita un servidor para funcionar.",chips:["c2",["PHP","Node.js"],52]},
+{t:72,e:92,sc:3,pn:3,n:"⚖️ Diferencias",x:"Entonces, ¿cuál es la diferencia? El lado del cliente se encarga de lo que el usuario ve y con lo que interactúa, mientras que el lado del servidor procesa la información y realiza las operaciones internas. ¡Ambos trabajan juntos para que una página web funcione correctamente!"},
+{t:92,e:102,sc:4,pn:4,n:"👋 ¡Hasta la próxima!",x:"¡Y listo! Ahora sabemos que ambos lados son fundamentales para desarrollar sitios web. ¡Gracias por acompañarme y hasta la próxima!"},
+{t:102,e:118,sc:6,wn:"ESCENA FINAL",n:"🎞️ Créditos",x:"Pero espera... todavía queda una pregunta. ¿Cómo viajan los mensajes entre el cliente y el servidor? Eso lo descubriremos en el próximo episodio. Mientras tanto, sigue explorando, sigue creando, ¡y no dejes de hacer clic! Continuará."}];
+/* guion del Sargento Byte */
+["¡Atención, reclutas! Hoy se enfrentan dos mundos. De un lado, el cliente. Del otro, el servidor. Y yo soy el único con las agallas para explicarlo. ¡En posición, comienza el entrenamiento!",
+"¡Firmes, novatos! Soy el Sargento Byte. Hoy aprenderán la programación del lado del cliente y del lado del servidor. Presten atención, porque yo no repito... bueno, sí, hay botón de repetir.",
+"¡Lado del cliente, novato! Es el código que se ejecuta en el navegador de tu usuario. ¡Mira ahí, recluta! HTML, CSS y JavaScript. Mis tres armas favoritas. Con ellas, las páginas se vuelven interactivas y dinámicas. ¿Ves ese botón? Clic, y el contador sube... sin molestar al servidor. Su ventaja: una experiencia rápida y fluida. Su debilidad: depende del navegador y del dispositivo. Nadie es perfecto... salvo yo.",
+"¡Ahora, el lado del servidor! Es código que corre en un servidor web, tras bambalinas. ¡Miren! PHP y Node.js. Mis tropas de la trastienda. Procesa información, administra datos y controla el funcionamiento interno de la página. Por ejemplo: el usuario se registra, y el servidor revisa sus datos y los guarda. Su ventaja: administra enormes cantidades de información. Su debilidad: necesita un servidor para funcionar. Todo soldado necesita su cuartel.",
+"¿La diferencia? ¡Escuchen bien! Miren el ejemplo: escriben usuario y contraseña, el servidor revisa sus datos, y la pantalla dice «Bienvenido». El cliente es lo que ven y tocan: la primera línea. El servidor procesa la información y hace el trabajo pesado, por dentro. Ambos trabajan juntos para que una web funcione. ¡Trabajo en equipo, soldados!",
+"¡Y eso es todo, soldados! Ambos lados son fundamentales para construir sitios web. Gracias por su atención. ¡Rompan filas, y hasta la próxima!",
+"Pero esperen... ¡todavía no rompan filas! Queda una pregunta. ¿Cómo viajan los mensajes entre el cliente y el servidor? Lo sabrán en el próximo episodio. Hasta entonces, sigan practicando, sigan creando... y no dejen de hacer clic. Esto... continuará."].forEach((x,i)=>SC[i].x=x);
+var pnt=0,pz=0;
 const $=id=>document.getElementById(id),sub=$('sub'),wipe=$('wipe');
 let t0=0,cur=-1,run=false,speaking=false,ac,mg,noteI=0,timers=[],mt,gid=0;
 /* fondos ilustrados */
@@ -167,8 +235,10 @@ V('#2c3e5a','#e0a77a',C(118,40,22,'#f6d6a8',.25)+C(118,40,13,'#fbe3bd',.85)+city
 V('#3f566f','#8fa9c0',R(4,i=>{const x=12+i*36,y=8+(i%2)*26;return W(x,y,30,20,'#fff',.18,2)+W(x,y,30,3.5,'#fff',.3,2)+R(3,j=>W(x+3,y+7+j*4,10+rn(i+j)*14,1.5,'#e8eef5',.6))})+'<text x="80" y="60" font-size="34" text-anchor="middle" fill="#fff" opacity=".08" font-family="monospace" font-weight="900">&lt;/&gt;</text>'),
 V('#1c232c','#3b4754',R(7,i=>{const x=6+i*22;return W(x,12,18,72,'#10161d',.92,2)+R(8,j=>W(x+2,16+j*8.5,14,5.5,'#2d3846',1,1)+C(x+13,18.7+j*8.5,.9,rn(i*8+j)>.5?'#4ade80':'#f5a524',.95))})+'<path d="M0 80C40 70 70 90 160 74" stroke="#9aa5b1" stroke-width=".8" fill="none" opacity=".5"/>'),
 V('#2f4f73','#6b5a4a',W(0,0,80,90,'#3f6c9a',.35)+W(80,0,80,90,'#a07856',.3)+'<path d="M80 0V90" stroke="#fff" stroke-dasharray="3 3" opacity=".5"/><path d="M20 20L60 50L100 30L140 62" stroke="#e4ebf2" opacity=".35" fill="none"/>'+R(16,i=>C(8+rn(i)*144,8+rn(i+40)*74,1.6,'#e4ebf2',.8))),
-V('#2c3e5a','#d98c5f',R(40,i=>C(rn(i)*160,rn(i+9)*50,.5+rn(i+3)*.6,'#fff',.8))+city('#1f2a3a',.95))];
-BG.forEach((s,i)=>{const d=document.createElement('div');d.className='bgl'+(i?'':' on');d.innerHTML=s;$('bgs').appendChild(d)});
+V('#2c3e5a','#d98c5f',R(40,i=>C(rn(i)*160,rn(i+9)*50,.5+rn(i+3)*.6,'#fff',.8))+city('#1f2a3a',.95)),
+V('#04060c','#16243c',R(50,i=>C(rn(i+20)*160,rn(i+60)*90,.4+rn(i)*.7,'#fff',.4+rn(i+7)*.5))+'<path d="M80 0L38 90H122Z" fill="#a9c6e0" opacity=".09"/>'+W(0,78,160,12,'#0a1020',.9)),
+V('#101a33','#4a3a66',R(60,i=>C(rn(i+3)*160,rn(i+11)*55,.4+rn(i)*.6,'#fff',.85))+C(130,22,17,'#f6e7c1',.14)+C(130,22,9,'#f6e7c1',.9)+city('#0b1220',.97))];
+BG.forEach((s,i)=>{const d=document.createElement('div');d.className='bgl'+(i===5?' on':'');d.innerHTML=s;$('bgs').appendChild(d)});
 (function(){const a=['{ }','</>','01','=>','()','#','<div>','fn','&&','404','API'],pt=$('pt');for(let i=0;i<24;i++){const s=document.createElement('span');s.textContent=a[i%a.length];s.style.left=(Math.random()*96)+'%';s.style.top=(30+Math.random()*60)+'%';s.style.animationDuration=(5+Math.random()*5)+'s';s.style.animationDelay=(-Math.random()*8)+'s';pt.appendChild(s)}})();
 /* personaje 3D */
 try{const T=THREE,cv=$('cv'),rd=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true});rd.setPixelRatio(Math.min(devicePixelRatio,2));
@@ -177,7 +247,7 @@ sc.add(new T.AmbientLight(0xffffff,.75));const dl=new T.DirectionalLight(0xfffff
 const p1=new T.PointLight(0xcfe3ff,.8,20);p1.position.set(-4,2,3);sc.add(p1);const p2=new T.PointLight(0xffd9b0,.8,20);p2.position.set(4,1,3);sc.add(p2);
 const gm=(c,e)=>new T.MeshStandardMaterial({color:c,emissive:e||0,roughness:.62,metalness:.05}),ol=new T.MeshBasicMaterial({color:0x14122b,side:T.BackSide}),Sg=r=>new T.SphereGeometry(r,32,24);
 const me=(g,m,x,y,z,sx,sy,sz,o)=>{const k=new T.Group();k.add(new T.Mesh(g,m));if(o===1){const q=new T.Mesh(g,ol);q.scale.setScalar(1.05);k.add(q)}k.position.set(x||0,y||0,z||0);k.scale.set(sx||1,sy||1,sz||1);return k};
-const skin=gm(0xd9a37e),hair=gm(0x1f1612),hood=gm(0x4a5568),hood2=gm(0x39424f),acc=gm(0x2a2e36),wh=gm(0xf1f1ee),dk=gm(0x1b1b1f),ring=gm(0xb8bec7);
+const skin=gm(0xd9a37e),hair=gm(0x1f1612),hood=gm(0x4b5a3a),hood2=gm(0x2f3a28),acc=gm(0x2a2e36),wh=gm(0xf1f1ee),dk=gm(0x1b1b1f),ring=gm(0xb8bec7);
 const root=new T.Group();sc.add(root);
 const torso=me(Sg(1),hood,0,-.1,0,1.25,1.5,.85);root.add(torso);
 root.add(me(new T.CylinderGeometry(.3,.35,.5,16),skin,0,1.5,0));
@@ -200,7 +270,7 @@ head.add(me(new T.BoxGeometry(.14,.04,.04),dk,0,.17,.97,1,1,1,0));
 head.add(me(Sg(.08),gm(0xc98d68),0,-.1,.93,1,1,.8,0));
 const eyes=new T.Group();eyes.position.y=.15;head.add(eyes);
 [-1,1].forEach(s=>{eyes.add(me(Sg(.12),wh,s*.34,0,.84,1,1.2,.5,0));eyes.add(me(Sg(.075),gm(0x4a3426),s*.34,0,.9,1,1,.5,0));eyes.add(me(Sg(.02),gm(0xffffff,0xffffff),s*.34-.02,.03,.94,1,1,1,0))});
-const brow=new T.Group();head.add(brow);[-1,1].forEach(s=>{const b=me(new T.BoxGeometry(.3,.06,.05),hair,s*.34,.5,.88,1,1,1,0);b.rotation.z=-s*.14;brow.add(b)});
+const brow=new T.Group();head.add(brow);[-1,1].forEach(s=>{const b=me(new T.BoxGeometry(.3,.06,.05),hair,s*.34,.5,.88,1,1,1,0);b.rotation.z=s*.32;brow.add(b)});
 const mouth=me(Sg(1),gm(0x7a3d3a),0,-.4,.86,.2,.04,.1,0);head.add(mouth);
 const lc=document.createElement('canvas');lc.width=lc.height=128;const cx=lc.getContext('2d'),gr=cx.createLinearGradient(0,0,128,128);gr.addColorStop(0,'#e2e8f0');gr.addColorStop(1,'#94a3b8');cx.fillStyle=gr;cx.fillRect(0,0,128,128);cx.font='900 54px monospace';cx.textAlign='center';cx.fillStyle='#334155';cx.fillText('</>',64,80);
 root.add(me(new T.BoxGeometry(2.3,.1,1.3),ring,0,-1.45,.45));
@@ -209,6 +279,7 @@ const lg=me(new T.PlaneGeometry(1.6,1),new T.MeshBasicMaterial({map:new T.Canvas
 root.add(me(new T.CylinderGeometry(2,2.2,.14,48),gm(0x1e293b),0,-1.58,.2,1,1,1,0));
 const rim=new T.Mesh(new T.TorusGeometry(2.1,.04,8,64),new T.MeshBasicMaterial({color:0xb8bec7}));rim.rotation.x=Math.PI/2;rim.position.set(0,-1.5,.2);root.add(rim);
 const orbs=[].map(c=>{const o=me(new T.OctahedronGeometry(.17),gm(c,c));root.add(o);return o});
+root.add(me(new T.BoxGeometry(.2,.3,.03),ring,-.12,.55,.8,1,1,1,0));root.add(me(new T.BoxGeometry(.2,.3,.03),ring,.1,.48,.81,1,1,1,0));
 const mug=me(new T.CylinderGeometry(.17,.15,.3,20),wh,1.55,-1.36,.7);root.add(mug);
 root.add(me(new T.CylinderGeometry(.14,.14,.02,20),gm(0x3b2415),1.55,-1.22,.7,1,1,1,0));
 root.add(me(new T.CylinderGeometry(.2,.15,.3,16),gm(0x9a5b3c),-1.6,-1.36,.7));
@@ -220,34 +291,35 @@ const k=speaking?1:0;root.position.y=Math.sin(t*1.6)*.05;torso.scale.y=1.5+Math.
 head.rotation.y=Math.sin(t*.9)*(.12+k*.1);head.rotation.x=Math.sin(t*1.3)*.04+k*Math.abs(Math.sin(t*3))*.06;head.rotation.z=Math.sin(t*.7)*.03;
 aR.rotation.z=.15+k*(.25+Math.sin(t*3)*.3);aR.rotation.x=(1-k)*(-.7+Math.sin(t*15)*.07)-k*(.5+Math.sin(t*3+1)*.3);
 aL.rotation.z=-.15-k*(.2+Math.sin(t*2.4+2)*.25);aL.rotation.x=(1-k)*(-.7+Math.sin(t*13+1)*.07)-k*(.4+Math.sin(t*2.7)*.25);
-eyes.scale.y=(t%4)>3.85?.1:1;brow.position.y=k*Math.abs(Math.sin(t*4))*.04;
+pz+=(pnt-pz)*.06;aR.rotation.z+=(1.5+Math.sin(t*5)*.09*k-aR.rotation.z)*pz;aR.rotation.x+=(-.3-aR.rotation.x)*pz;aL.rotation.z+=(-.5-aL.rotation.z)*pz*.8;head.rotation.y+=pz*.4;root.rotation.y=pz*.25;mouth.rotation.z=.2;eyes.scale.y=(t%4)>3.85?.1:1;brow.position.y=k*Math.abs(Math.sin(t*4))*.04;
 mouth.scale.y=speaking?.05+Math.abs(Math.sin(t*13))*.1*(.6+.4*Math.sin(t*5)):.035;mouth.scale.x=speaking?.2+Math.sin(t*9)*.03:.22;
 orbs.forEach((o,i)=>{const a=t*.8+i*2.1;o.position.set(Math.cos(a)*2.2,2.1+Math.sin(a*1.3)*.5,Math.sin(a)*1.2);o.rotation.y=t*2});
 steam.forEach((m,i)=>{const p=(t*.35+i/3)%1;m.position.y=-1.15+p*.6;m.position.x=1.55+Math.sin(t*2+i)*.04;m.material.opacity=.4*(1-p);m.scale.setScalar(1+p)});
 rd.render(sc,cam);requestAnimationFrame(loop)}
 requestAnimationFrame(loop)}catch(e){$('cv').style.display='none';$('fb').style.display='block'}
 /* audio, voz y línea de tiempo */
-function pickVoice(){const v=speechSynthesis.getVoices();return v.find(x=>/es[-_]MX/i.test(x.lang))||v.find(x=>/es[-_](US|419|AR|CO)/i.test(x.lang))||v.find(x=>/^es/i.test(x.lang))}
+function pickVoice(){const v=speechSynthesis.getVoices();return v.find(x=>/^es/i.test(x.lang)&&/jorge|diego|pablo|raul|raúl|carlos|juan|enrique|male|hombre/i.test(x.name))||v.find(x=>/es[-_]MX/i.test(x.lang))||v.find(x=>/es[-_](US|419|AR|CO)/i.test(x.lang))||v.find(x=>/^es/i.test(x.lang))}
 function music(){ac=new (window.AudioContext||window.webkitAudioContext)();mg=ac.createGain();mg.gain.value=.05;mg.connect(ac.destination);
 const ch=[[220,261.6,329.6],[174.6,220,261.6],[196,246.9,293.7],[164.8,207.7,246.9]];
 mt=setInterval(()=>{const c=ch[Math.floor(noteI/8)%4],f=c[noteI%3]*(noteI%8>5?2:1),o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,ac.currentTime);g.gain.exponentialRampToValueAtTime(.8,ac.currentTime+.02);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+.35);o.connect(g);g.connect(mg);o.start();o.stop(ac.currentTime+.4);noteI++},250)}
-function swap(s){const tt=$('title');tt.textContent=s.sc?s.n.replace(/^\S+\s/,''):'Cliente vs. Servidor';tt.classList.remove('pp');void tt.offsetWidth;tt.classList.add('pp');document.querySelectorAll('.scene').forEach((e,k)=>e.classList.toggle('on',k===s.sc));document.querySelectorAll('.bgl').forEach((e,k)=>e.classList.toggle('on',k===s.sc))}
+function sfx(f,d,ty){if(!ac)return;const o=ac.createOscillator(),g=ac.createGain();o.type=ty||'sine';o.frequency.value=f;g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+d)}
+function swap(s){$('stage').classList.toggle('cin',s.sc===5);const tt=$('title');tt.textContent=s.sc?s.n.replace(/^\S+\s/,''):'Cliente vs. Servidor';tt.classList.remove('pp');void tt.offsetWidth;tt.classList.add('pp');document.querySelectorAll('.scene').forEach((e,k)=>e.classList.toggle('on',k===s.sc));document.querySelectorAll('.bgl').forEach((e,k)=>e.classList.toggle('on',k===s.sc))}
 function show(i){cur=i;const s=SC[i];timers.forEach(clearTimeout);timers=[];
-if(i===0)swap(s);else{$('wt').textContent=s.n;$('wn').textContent='PARTE '+i+' DE '+(SC.length-1);wipe.classList.remove('go');void wipe.offsetWidth;wipe.classList.add('go');timers.push(setTimeout(()=>swap(s),650))}
+if(s.cut)swap(s);else{$('wt').textContent=s.n;$('wn').textContent=s.wn||(s.pn?'PARTE '+s.pn+' DE 4':'');wipe.classList.remove('go');void wipe.offsetWidth;wipe.classList.add('go');timers.push(setTimeout(()=>swap(s),650))}
 const parts=s.x.match(/[^.!?¡¿]*[.!?]+|[^.!?]+$/g).map(p=>p.trim()).filter(Boolean),tot=parts.join('').length,dur=(s.e-s.t)*1000-400;let acc=0;
 parts.forEach(p=>{timers.push(setTimeout(()=>{sub.textContent=p;sub.classList.add('on')},acc/tot*dur));acc+=p.length});
 if(s.chips){const[id,l,d]=s.chips;$(id).innerHTML='';l.forEach((n,k)=>timers.push(setTimeout(()=>{$(id).insertAdjacentHTML('beforeend','<span class="chip">'+n+'</span>')},(d+k*1.4-s.t)*1000)))}
-if(s.sc===4)timers.push(setTimeout(boom,1100));if(s.sc===1){$('n1').textContent=0;for(let k=1;k<=12;k++)timers.push(setTimeout(()=>{$('n1').textContent=k},1500+k*1100))}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.x),v=pickVoice();if(v)u.voice=v;u.lang=v?v.lang:'es-MX';
-const w=s.x.split(/\s+/).length;u.rate=Math.min(1.5,Math.max(.8,w/((s.e-s.t)-.6)/2.6));u.pitch=1.15;
+if(s.sc===4)timers.push(setTimeout(boom,1100));if(s.sc===5){[0,800,1600].forEach((m,k)=>timers.push(setTimeout(()=>sfx(k<2?660:990,.3,'square'),m)));timers.push(setTimeout(()=>sfx(80,1),5000))}if(s.sc===6)timers.push(setTimeout(()=>{boom();sfx(988,.5);setTimeout(()=>sfx(1319,.9),200)},14300));if(s.sc===1){$('n1').textContent=0;for(let k=1;k<=12;k++)timers.push(setTimeout(()=>{$('n1').textContent=k},1500+k*1100))}pnt=[1,2,3,6].includes(s.sc)?1:0;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.x),v=pickVoice();if(v)u.voice=v;u.lang=v?v.lang:'es-MX';
+const w=s.x.split(/\s+/).length;u.rate=Math.min(1.5,Math.max(.8,w/((s.e-s.t)-.6)/2.6));u.pitch=.55;
 u.onstart=()=>speaking=true;u.onend=()=>speaking=false;speechSynthesis.speak(u)}
 function boom(){const w=$('stage').clientWidth;for(let i=0;i<46;i++){const c=document.createElement('i');c.className='cf';c.style.cssText=`background:hsl(${rn(i)*360},55%,62%);--x:${(rn(i+5)-.5)*w*.9}px;--y:${rn(i+9)*w*.4-w*.1}px;--r:${rn(i+2)*900}deg`;$('stage').appendChild(c);setTimeout(()=>c.remove(),2300)}}
-SC.slice(1).forEach(x=>{const m=document.createElement('u');m.style.cssText='position:absolute;top:0;bottom:0;width:2px;background:#0009;left:'+x.t/90*100+'%';$('bar').appendChild(m)});
+SC.slice(1).forEach(x=>{const m=document.createElement('u');m.style.cssText='position:absolute;top:0;bottom:0;width:2px;background:#0009;left:'+x.t/TOTAL*100+'%';$('bar').appendChild(m)});
 function tick(){if(!run)return;const t=(performance.now()-t0)/1000;
-if(t>=90){end();return}
+if(t>=TOTAL){end();return}
 const i=SC.findIndex(s=>t>=s.t&&t<s.e);if(i!==cur)show(i);
-$('pg').style.width=t/90*100+'%';$('time').textContent=Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')+' / 1:30';
+$('pg').style.width=t/TOTAL*100+'%';$('time').textContent=Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')+' / '+FT;
 requestAnimationFrame(tick)}
-function end(){run=false;speechSynthesis.cancel();speaking=false;clearInterval(mt);timers.forEach(clearTimeout);$('pg').style.width='100%';$('time').textContent='1:30 / 1:30';sub.classList.remove('on');$('rp').style.display='inline-block'}
+function end(){run=false;speechSynthesis.cancel();speaking=false;clearInterval(mt);timers.forEach(clearTimeout);$('pg').style.width='100%';$('time').textContent=FT+' / '+FT;sub.classList.remove('on');$('rp').style.display='inline-block'}
 function begin(){$('start').style.display='none';$('rp').style.display='none';cur=-1;sub.classList.remove('on');try{if(ac)ac.close();music()}catch(e){}t0=performance.now();run=true;tick()}
 $('go').onclick=begin;$('rp').onclick=begin;
 </script></body></html>
